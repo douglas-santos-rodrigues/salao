@@ -1,0 +1,29 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.8.2
+2 info using node@v20.19.4
+3 silly config load:file:C:\Users\dougl\AppData\Roaming\nvm\v20.19.4\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\dougl\OneDrive\Área de Trabalho\projetos\barbearia\app-mobile\.npmrc
+5 silly config load:file:C:\Users\dougl\.npmrc
+6 silly config load:file:C:\Users\dougl\OneDrive\Área de Trabalho\projetos\barbearia\app-mobile\etc\npmrc
+7 verbose title npm install https://registry.npmjs.org/expo-image-manipulator/-/expo-image-manipulator-56.0.26.tgz
+8 verbose argv "--prefix" "app-mobile" "install" "--offline" "--cache" ".local-tools/npm-cache" "https://registry.npmjs.org/expo-image-manipulator/-/expo-image-manipulator-56.0.26.tgz"
+9 verbose logfile logs-max:10 dir:C:\Users\dougl\OneDrive\Área de Trabalho\projetos\barbearia\.local-tools\npm-cache\_logs\2026-12-02T17_40_53_863Z-
+10 verbose logfile C:\Users\dougl\OneDrive\Área de Trabalho\projetos\barbearia\.local-tools\npm-cache\_logs\2026-12-02T17_40_53_863Z-debug-0.log
+11 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+12 silly logfile done cleaning log files
+13 http fetch GET 200 https://registry.npmjs.org/expo-image-manipulator/-/expo-image-manipulator-56.0.26.tgz 170ms (cache hit)
+14 silly idealTree buildDeps
+15 silly fetch manifest expo-image-manipulator@https://registry.npmjs.org/expo-image-manipulator/-/expo-image-manipulator-56.0.26.tgz
+16 http fetch GET 200 https://registry.npmjs.org/expo-image-manipulator/-/expo-image-manipulator-56.0.26.tgz 112ms (cache hit)
+17 silly fetch manifest expo@56.0.24
+18 silly packumentCache full:https://registry.npmjs.org/expo cache-miss
+19 silly placeDep ROOT expo-image-manipulator@56.0.26 OK for: barbearia-mobile@0.1.0 want: https://registry.npmjs.org/expo-image-manipulator/-/expo-image-manipulator-56.0.26.tgz
+20 silly reify moves {}
+21 silly audit report null
+22 silly ADD node_modules/expo-image-manipulator
+23 verbose cwd C:\Users\dougl\OneDrive\Área de Trabalho\projetos\barbearia
+24 verbose os Windows_NT 10.0.26300
+25 verbose node v20.19.4
+26 verbose npm  v10.8.2
+27 verbose exit 0
+28 info ok

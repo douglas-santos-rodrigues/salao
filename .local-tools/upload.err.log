@@ -1,0 +1,7 @@
+[Wed Dec  2 14:46:57 2026] PHP 8.5.0 Development Server (http://127.0.0.1:8001) started
+[Wed Dec  2 14:46:57 2026] 127.0.0.1:52156 Accepted
+[Wed Dec  2 14:46:57 2026] 127.0.0.1:52156 [200]: GET /upload-check-62e849.php
+[Wed Dec  2 14:46:57 2026] 127.0.0.1:52156 Closing
+[Wed Dec  2 14:46:58 2026] 127.0.0.1:52162 Accepted
+[Wed Dec  2 14:46:59 2026] 127.0.0.1:52162 [200]: POST /upload-check-62e849.php
+[Wed Dec  2 14:46:59 2026] 127.0.0.1:52162 Closing

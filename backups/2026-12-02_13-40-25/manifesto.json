@@ -1,0 +1,1054 @@
+{
+  "criado": "2026-12-02T13:40:28.1113160-03:00",
+  "php": "PHP 8.5.0 (cli) (built: Nov 19 2025 09:56:40) (NTS Visual C++ 2022 x64)",
+  "postgres": "pg_dump (PostgreSQL) 16.3",
+  "arquivos": [
+    {
+      "arquivo": "agentes/revisor-aderencia.toml",
+      "sha256": "C382698AC959F7B6E6A2A1BA1C2D6178F966494D02E1DA233464EA232B959AD9"
+    },
+    {
+      "arquivo": "app-mobile/assets/fundo_mobile.png",
+      "sha256": "24D6AA9A1230C0F14D6A3553116A5AA8D66FE6440EE3625970B18C875847C9DB"
+    },
+    {
+      "arquivo": "app-mobile/src/AccountScreens.tsx",
+      "sha256": "C9C86E69CB42F633651794EE0125F527064117C36DD8E82602E9180DBE7E9189"
+    },
+    {
+      "arquivo": "app-mobile/src/AgendaScreen.tsx",
+      "sha256": "3243BE98A19535867473F6F81704E7768E07C2ECDF78A9C167AD470ED580AC58"
+    },
+    {
+      "arquivo": "app-mobile/src/api.ts",
+      "sha256": "B5BA247DDCAC197D2E1E03986691D6DEF9F60AC4A95F9A8832B705C47B03326A"
+    },
+    {
+      "arquivo": "app-mobile/src/App.tsx",
+      "sha256": "FE98A5B1F4EB7A217D0408F79E87E73CBB296738789E1ABCE05DA1252C981D2D"
+    },
+    {
+      "arquivo": "app-mobile/src/AppIcon.tsx",
+      "sha256": "5182EB22B4B0D054E2D472BB3B9315AF5C25506D733F4CB9826826366AC93D2A"
+    },
+    {
+      "arquivo": "app-mobile/src/AuthAppearance.tsx",
+      "sha256": "D368B598DD0D3A57E4BBFF4EE7B2660BC34F22CAF1DECAACF9D2D968C7B253D7"
+    },
+    {
+      "arquivo": "app-mobile/src/BookingLinkScreen.tsx",
+      "sha256": "8CCDB24DEEA86A7656AFFBED82226F607400FED69446275FBFD4446360BC6023"
+    },
+    {
+      "arquivo": "app-mobile/src/CustomersScreen.tsx",
+      "sha256": "A370FD5CE3728183D4DC81017C8A0C7918707BD59A580A161C17978E1CEE63E3"
+    },
+    {
+      "arquivo": "app-mobile/src/dates.ts",
+      "sha256": "662FD7FFDFE9C3081AB64F0BE29D246E5A8112F372918C7051863F4FC4D99D41"
+    },
+    {
+      "arquivo": "app-mobile/src/HomeScreen.tsx",
+      "sha256": "3B1F2B5DDB0C3A88DC0DEA309C84F8111C404352A602401E0CBC200AC8F59609"
+    },
+    {
+      "arquivo": "app-mobile/src/LoginScreen.tsx",
+      "sha256": "CAF9EE72E29F2A73DA8FAF3853023337A62253D957731E93277DC0DB95372C10"
+    },
+    {
+      "arquivo": "app-mobile/src/ServicesScreen.tsx",
+      "sha256": "00FBB7DBF2DEAC18D9AE2ED65C03FD8384DD83BA625985D85FDA7C64366C8AA9"
+    },
+    {
+      "arquivo": "app-mobile/src/sessionStore.ts",
+      "sha256": "CB54067EBDDCBA2B537BA450843F29B18BA4E7A70F6C6461D7953818BB43AA57"
+    },
+    {
+      "arquivo": "app-mobile/src/TeamScreen.tsx",
+      "sha256": "259D6E7AEC54D6233E30C7835D4EE43497EE257A8746F0A0ED6F62F5E3F4491B"
+    },
+    {
+      "arquivo": "app-mobile/src/theme.ts",
+      "sha256": "6A6BBC1C3440378DF1B14E532F829DF424870F524BF7BD963FF28EC457047E06"
+    },
+    {
+      "arquivo": "app-mobile/src/WelcomeScreen.tsx",
+      "sha256": "DBB79AF7C95112222DF421E0F4D578922A8C44BEC7084072AC3080BEF2884EF0"
+    },
+    {
+      "arquivo": "app-mobile/src/workspaceCatalog.ts",
+      "sha256": "A298A3C267C17B6DF31A08A886FF81404048F8D0D4176DFDA700012B0C3583F1"
+    },
+    {
+      "arquivo": "app-mobile/src/WorkspaceMenu.tsx",
+      "sha256": "EE2316F0BE611FDD2CB6B642243496788A3D9E4B2FA1127EB90A4AAEDB7DC01F"
+    },
+    {
+      "arquivo": "app-mobile/.env.example",
+      "sha256": "FDF109B138A8B0580623897E0DF096153CB8A73CA5C7966189E827C5669A5700"
+    },
+    {
+      "arquivo": "app-mobile/.gitignore",
+      "sha256": "53BE6D66609AEB4768345E09291D1CC20D550572175BB50A71E5AEDB230F2581"
+    },
+    {
+      "arquivo": "app-mobile/app.json",
+      "sha256": "CD67E19DB58242E1FADF1210E592F9679FC154111A1AA2098D1B01C6BE8BF494"
+    },
+    {
+      "arquivo": "app-mobile/expo-dev-20261201.err.log",
+      "sha256": "B64031C6C400DB720F7D86C313BC445361E756281FFD169A01A97E534214B47A"
+    },
+    {
+      "arquivo": "app-mobile/expo-dev-20261201.out.log",
+      "sha256": "F842B1E2B5DB7687293688155D2AC65B65DA26E2DF13930CDD607CAA66C3A7C2"
+    },
+    {
+      "arquivo": "app-mobile/index.ts",
+      "sha256": "D8C92AA6D3F8C7295AEDA4D9DBFD203EC1CBC9A9BFB3B95B8C3AD9B2ACA4DF3F"
+    },
+    {
+      "arquivo": "app-mobile/package-lock.json",
+      "sha256": "EDCD9B696A874398AB4F155ADAE01B52538E689A2C4226AAECF63BB0384AAA1A"
+    },
+    {
+      "arquivo": "app-mobile/package.json",
+      "sha256": "0F063168B2608A4112B79684A757A62410AD54CA5FA692DCAF0741AAF1874C08"
+    },
+    {
+      "arquivo": "app-mobile/README.md",
+      "sha256": "7CFBAC2C8027ABA7D7A2F007EA34BD3E384E4617C2DBBAC6C8303FBD3E28A6E0"
+    },
+    {
+      "arquivo": "app-mobile/tsconfig.json",
+      "sha256": "741AA170C9E1AF4883D8BFEA85A8E7D5A590EE932EDEA88597E564AC32FBF9FE"
+    },
+    {
+      "arquivo": "backend/app/Accounts/AccountInput.php",
+      "sha256": "0480F0D625CDEE1F7FBED8E8125CC0915CE66F42840B22283304DF22032FC5BF"
+    },
+    {
+      "arquivo": "backend/app/Accounts/Identity.php",
+      "sha256": "883132E61976C3B4771847D35EA43559762C4DFA19531D5C34B861ED9EEB3D8D"
+    },
+    {
+      "arquivo": "backend/app/Accounts/RegisterCompany.php",
+      "sha256": "419ECF85A69895A2230A174C5590EA0CAD21F91281C76CCA245A573A9F42C6DC"
+    },
+    {
+      "arquivo": "backend/app/Accounts/Team.php",
+      "sha256": "A066B8E7D8D64BAEC6ACBBCE2EEC3758F8B25E6392621165D18D18E50BD49FF5"
+    },
+    {
+      "arquivo": "backend/app/Agenda/ConsultaDiaria.php",
+      "sha256": "A5C120762AAFF7828214A79A533A5232E91561AF70EBF173397BF552CCCDD6BB"
+    },
+    {
+      "arquivo": "backend/app/Auth/ApiTokens.php",
+      "sha256": "3F6DE5059EF3127951EE882FA5A281BDD97F63EBBB4ED2E837CABFF0D300CDA3"
+    },
+    {
+      "arquivo": "backend/app/Catalogo/CadastroCatalogo.php",
+      "sha256": "83ED093B4938685FC7196F6D8F4AE65756545270D6EAF0BF4B0FC9E83D43A3E0"
+    },
+    {
+      "arquivo": "backend/app/Catalogo/PermissoesCatalogo.php",
+      "sha256": "267BE08128D6D5E4BD0BEC0A28199C5FFB716884936792BC94ECCBFE4EDDD284"
+    },
+    {
+      "arquivo": "backend/app/Clientes/CadastroClientes.php",
+      "sha256": "FC73D146FA55656F015D17618B20E483C9BB75F9F7F15E0164D39DFFEAAB4EEE"
+    },
+    {
+      "arquivo": "backend/app/Clientes/PermissoesClientes.php",
+      "sha256": "5127E15AE227AE7F4CAD3289BFA03F65A0E3EA525BD1AF58A9EA50BB3B70559F"
+    },
+    {
+      "arquivo": "backend/app/Console/Commands/SeedPilot.php",
+      "sha256": "D1FAC9C4B02FC4305E2B3C831B1C8A58AB703BDDA5427A8511E864F2DE733F55"
+    },
+    {
+      "arquivo": "backend/app/Http/Controllers/Api/AccountsController.php",
+      "sha256": "C8DB82B630834AF183B33F56988E962450E872377B6FAA4D1018E685ED90B716"
+    },
+    {
+      "arquivo": "backend/app/Http/Controllers/Api/AgendaController.php",
+      "sha256": "521B5E168F7F9E609EC688C6D67790410D68B894E748AF364E5154B674F5764B"
+    },
+    {
+      "arquivo": "backend/app/Http/Controllers/Api/CatalogoController.php",
+      "sha256": "EB651541F452C1E8A63CF854FDDB33DAF00018FD7DDF3BB92AC22F48C6DC88CF"
+    },
+    {
+      "arquivo": "backend/app/Http/Controllers/Api/ClientesController.php",
+      "sha256": "A5821AFD38119269552F5DD5D042D8645447A55BEFE2626E82E47F347CA42D01"
+    },
+    {
+      "arquivo": "backend/app/Http/Controllers/Api/SessionController.php",
+      "sha256": "B30F74EE9864D3E2626D6DB7A3BBB0571FDC18AB0D999AC85E915865BEC3BD0F"
+    },
+    {
+      "arquivo": "backend/app/Http/Controllers/PortalController.php",
+      "sha256": "D700C31721648FE0D2D00A863DC56FE607A9A3EBEB3F1B163A09FEBF988184D6"
+    },
+    {
+      "arquivo": "backend/app/Http/Controllers/WebAccountsController.php",
+      "sha256": "B6CF6A3836CF4F5F3A3AB72741CA08DB91416C29ED19CAB570AA3B3EDDE5FEF9"
+    },
+    {
+      "arquivo": "backend/app/Http/Controllers/WebCatalogoController.php",
+      "sha256": "2CE025A93DBA89DAAD146A95FBB988E73372AE31FE6681163A4971DE8AD17485"
+    },
+    {
+      "arquivo": "backend/app/Http/Controllers/WebClientesController.php",
+      "sha256": "6E1C23CBA2BC9DA603F7D042CF9CCD57909C3B393E01B8016F689CBFD0F0E082"
+    },
+    {
+      "arquivo": "backend/app/Http/RequirePermanentPassword.php",
+      "sha256": "7D4C1680982FB501769C41AAAEC6634D0A65BADCF03DBE3FAE8DF2365F4A3C9F"
+    },
+    {
+      "arquivo": "backend/app/Http/ValidateWebSession.php",
+      "sha256": "AA35FB630FE4C13247054D7F22A646605097A9E42AA23F8E178E6266E314FD6E"
+    },
+    {
+      "arquivo": "backend/app/Jobs/SendAccountLink.php",
+      "sha256": "5DF19369E09D6E20BCB6D1D67A9EF9D7E14B4969CC0E20B68E9D601180044023"
+    },
+    {
+      "arquivo": "backend/app/Models/User.php",
+      "sha256": "DBDB9B4582D5CD1DE66AC407BF6B480724D662CCCDDEE1B7399BCD7A0BE4B7C5"
+    },
+    {
+      "arquivo": "backend/app/Providers/AppServiceProvider.php",
+      "sha256": "DB36658A964A573D14532DABC05C97F20D5D0F450D2E4F4AE0E7E8D3FE743A48"
+    },
+    {
+      "arquivo": "backend/app/Reservas/MeusAgendamentos.php",
+      "sha256": "3F2DB8E8DD860E176E182325D732DFA0A8CD6E07AE93087F0E353C16131E77DD"
+    },
+    {
+      "arquivo": "backend/app/Reservas/Portal.php",
+      "sha256": "6DF4BE46F2D4FAE7F632458133F9A03D997E9FCC98E91886EFA964A9001BC9E7"
+    },
+    {
+      "arquivo": "backend/bootstrap/app.php",
+      "sha256": "E4988C1DC3600687DEFB4D12DE3CDEDF896FD1703489A9A0330ED671C1684176"
+    },
+    {
+      "arquivo": "backend/bootstrap/providers.php",
+      "sha256": "2EF405F988A6EF3F5222BFBDD89352A6AD7B2E9E21AA25E236AC5DFF58358953"
+    },
+    {
+      "arquivo": "backend/config/auth.php",
+      "sha256": "E290E65907E49935058AAFD2B1A9584CDEA15FA2CF8B57DC384A143D96B748F5"
+    },
+    {
+      "arquivo": "backend/config/workspace-menu.php",
+      "sha256": "855D1AD0384921C7C696FC323E190D17CC7521E975474CFDFBA8BF8D55DDA37F"
+    },
+    {
+      "arquivo": "backend/database/migrations/sql/barbearia-inicial.sql",
+      "sha256": "69D847601867C00A2B48F2BC235C7E2D7A70544007EF0EEB1EC2DF17A4E4D17C"
+    },
+    {
+      "arquivo": "backend/database/migrations/sql/remover-barbearia-inicial.sql",
+      "sha256": "23B87FCC2A7433A22743298309F54C0CD704A1D7424613898EF0C9F21E6A3B60"
+    },
+    {
+      "arquivo": "backend/database/migrations/2026_11_30_000000_create_barbearia_schema.php",
+      "sha256": "67FE857B03AADA9932BE84489DB5879382C6355FC708D6FC1AB99BF346A068C8"
+    },
+    {
+      "arquivo": "backend/database/migrations/2026_11_30_000001_create_queue_tables.php",
+      "sha256": "90A38AC3B858AFDCC05E36754101F19644A477000E940DF294F0E1BAEBB31296"
+    },
+    {
+      "arquivo": "backend/database/migrations/2026_11_30_000002_create_api_tokens_table.php",
+      "sha256": "EFC7E66E06B7F7C55B5BFE0513FFE446B45DDAF44E275D7C4BAA7206F56A8B1B"
+    },
+    {
+      "arquivo": "backend/database/migrations/2026_11_30_000003_add_account_onboarding.php",
+      "sha256": "E84556ADF2F967D507553066075A4F641CE1F42C1E6F87BE8D58CD19E3AC2FE5"
+    },
+    {
+      "arquivo": "backend/database/migrations/2026_12_01_000000_grant_customer_permissions.php",
+      "sha256": "F02724BEBBC2D1959A5AD94E6A9669BBD525D036F3074D48E65C4D05BAFC9F51"
+    },
+    {
+      "arquivo": "backend/database/migrations/2026_12_01_000001_grant_catalog_permissions.php",
+      "sha256": "47AC026AB21AC1E40F21DE2766C93D4025EDB8B047554FB5732055225A71C5E9"
+    },
+    {
+      "arquivo": "backend/database/migrations/2026_12_02_000000_create_portal_challenges.php",
+      "sha256": "482B06AAECC1D01B75A6C2F835F3E9BCA5B4AB9D486D02BB3187FE56F187A90E"
+    },
+    {
+      "arquivo": "backend/public/.htaccess",
+      "sha256": "93AF9B096856BA64EF496BF492351CBB08EDEC21836C1732E7A9D0032B41064F"
+    },
+    {
+      "arquivo": "backend/public/fundo_web.png",
+      "sha256": "02B353956190D9F8209309DE9A021BB25DBCA6272CBCD55297B2F3F15C82FF8C"
+    },
+    {
+      "arquivo": "backend/public/index.php",
+      "sha256": "D2980BBD87A35DBA336658399A797503B2647070105EC50D773A14A087A8FB9D"
+    },
+    {
+      "arquivo": "backend/public/portal.css",
+      "sha256": "08BAE431C5C1F07DE1AB3D5F4B6E0874A85E7F1337AB8316DA53A038BACBDB78"
+    },
+    {
+      "arquivo": "backend/public/portal.js",
+      "sha256": "10D5376ED2EA09E2FE54EA162A97BEBCC3E8D9D518B480FA0C59AF1C44AA4E3A"
+    },
+    {
+      "arquivo": "backend/resources/views/catalogo/formulario.blade.php",
+      "sha256": "98AD10153C862BA77A8BE479D9357BB59C25DE416D4C3399BB72B1CE8FCCE596"
+    },
+    {
+      "arquivo": "backend/resources/views/catalogo/lista.blade.php",
+      "sha256": "2E39CC214947B61710E04342A60CFBFE9477F76AF29B13E037DD6323930052EB"
+    },
+    {
+      "arquivo": "backend/resources/views/aceite.blade.php",
+      "sha256": "B2F4A31F1D0FF497865ADE4198ED425856D6EF838510B22C284C406C8F9E82B9"
+    },
+    {
+      "arquivo": "backend/resources/views/cadastro.blade.php",
+      "sha256": "8735E7B1B8FD8D2DD72092E3923498FE30FC5464411F461C1B7EDF0DBB9206AB"
+    },
+    {
+      "arquivo": "backend/resources/views/cliente-formulario.blade.php",
+      "sha256": "7B582C5DFC65D70265CDDC50A777FFE5BF9E59907ED194DEE944C299473A2F2E"
+    },
+    {
+      "arquivo": "backend/resources/views/clientes.blade.php",
+      "sha256": "1D675CF7215724B0816BF5CC8777A18B1D19F111C23161273E51F65634A7B748"
+    },
+    {
+      "arquivo": "backend/resources/views/conta.blade.php",
+      "sha256": "28224B0F8CD0F565BC61F03B0FFD991014AF3D31BA5C3823AC5A93793DB0F692"
+    },
+    {
+      "arquivo": "backend/resources/views/credenciais.blade.php",
+      "sha256": "CB385C53AA61DD8C3A5A05D4EF5FC00A4B9079EF24F3FBC61075CBE07C3D6E83"
+    },
+    {
+      "arquivo": "backend/resources/views/entrar.blade.php",
+      "sha256": "9B5B090206CD312E15DA7889E7847592A62704E585D5C6265BC3732A92EAB560"
+    },
+    {
+      "arquivo": "backend/resources/views/equipe-campos.blade.php",
+      "sha256": "B4E96DB4F69466B404BDD5E1A988E2EC82779114FFCFFB39E71BD31411539232"
+    },
+    {
+      "arquivo": "backend/resources/views/equipe.blade.php",
+      "sha256": "60C98DBBF38A0371C983FA499B1109BE2A80F4A2490F2F4021503F8C91C78BE2"
+    },
+    {
+      "arquivo": "backend/resources/views/exclusao.blade.php",
+      "sha256": "FC298E19343F0E76CA3EAA6BCC53EB4862ECA8F5124CE24E3618EC8E84F694C8"
+    },
+    {
+      "arquivo": "backend/resources/views/inicio.blade.php",
+      "sha256": "BC294C6D7C82BFD0C1774E3133C89B4D07EF77CB52EEBC45E795E2D6DB8812A2"
+    },
+    {
+      "arquivo": "backend/resources/views/layout.blade.php",
+      "sha256": "C4A2130CBC2FD838E5B823A2A4CFD19EC572F70226EB75330FD8526379EF6958"
+    },
+    {
+      "arquivo": "backend/resources/views/link.blade.php",
+      "sha256": "5D40BD8628BFD34970D755FF47446D631CFF4385BE2A339D06EDF410FB4DAC3B"
+    },
+    {
+      "arquivo": "backend/resources/views/nova-senha.blade.php",
+      "sha256": "BD40F2AD51BE8FFF97A02282AD037EEDBE1498CF577B52762F21007AED528B4E"
+    },
+    {
+      "arquivo": "backend/resources/views/painel.blade.php",
+      "sha256": "DB2E3FD6F49A70FC6A02BEBAF7B2AC5A308E7DF7778D70005894C6892A14DF01"
+    },
+    {
+      "arquivo": "backend/resources/views/portal-indisponivel.blade.php",
+      "sha256": "FB0F30C3C7BB2F5FBE4297F9BF04E722CD51BC1CC2456D4920FDC61D97762A59"
+    },
+    {
+      "arquivo": "backend/resources/views/portal.blade.php",
+      "sha256": "FCDD2364B28CDA5A1D2A97604B3C1966A9CE37004DACA847D00365B376600AB3"
+    },
+    {
+      "arquivo": "backend/resources/views/sair.blade.php",
+      "sha256": "FE0F833F5E0A7896C314724E88BB4007869EE555C3BBE53D01A5D307B11F0A58"
+    },
+    {
+      "arquivo": "backend/resources/views/senha.blade.php",
+      "sha256": "5D1AB991FA6CCA33C6C2EE54E34F7CCC100403BB8C7B5806AB16E81DE2DA0896"
+    },
+    {
+      "arquivo": "backend/resources/views/workspace-menu-items.blade.php",
+      "sha256": "7EC8EB907506B6E9485A5F84034679CDC70A8538D354B44286DF1ED4EE378A70"
+    },
+    {
+      "arquivo": "backend/resources/views/workspace-menu.blade.php",
+      "sha256": "B50B3330CF0473CEA62144108B5BCC8A1E486F2D0CB7338B3ED6396663ED38AA"
+    },
+    {
+      "arquivo": "backend/routes/api.php",
+      "sha256": "D399D9FEEF6BF39DC5B4F236BC317C12152682F2EB495389A5245A619FF851C0"
+    },
+    {
+      "arquivo": "backend/routes/web.php",
+      "sha256": "36552182DB429725F6CF250B6A7335A2D305C8DF24C5F4C731D88404A959D0E4"
+    },
+    {
+      "arquivo": "backend/tests/accounts-smoke.php",
+      "sha256": "234AA2658EE8289E11447C3A07B22E434E2599316A9D03ED36F255FA371D7EA2"
+    },
+    {
+      "arquivo": "backend/tests/catalogo-flow.php",
+      "sha256": "5477FA8D36C0133C222C290B136BE0780136B5DC0A18B35DF4A61E0F73098DF6"
+    },
+    {
+      "arquivo": "backend/tests/clientes-flow.php",
+      "sha256": "E5D490D42F5B52AA39AEFE5197E62BF65E85363FEF3BABDF3A835352C7118275"
+    },
+    {
+      "arquivo": "backend/tests/meus-agendamentos-flow.php",
+      "sha256": "79422C2A6B1FDC3C64B8ADDF7E3726A69F82F63248132912C65FEF60CC01961D"
+    },
+    {
+      "arquivo": "backend/tests/portal-flow.php",
+      "sha256": "4B0EFE2E40C25D459112633A13524DF4F7A80EFEB9B3AD186ACBF97BB034B3CB"
+    },
+    {
+      "arquivo": "backend/.env",
+      "sha256": "A064F773A4D1FCCDFB80AED38C9FB99BF3E5E4AA63A0981F0A9269CBC3843506"
+    },
+    {
+      "arquivo": "backend/.env.example",
+      "sha256": "6039496D1B0D68B49B6FFE3D73CFE2599B6E0DF374BFF13FEBEE3154E2DF08C2"
+    },
+    {
+      "arquivo": "backend/.gitignore",
+      "sha256": "331A258D3C6569F8665CBC18A30178EEE1E2E78A391BF46064873F9621856CBD"
+    },
+    {
+      "arquivo": "backend/artisan",
+      "sha256": "E7674E11342684DC0B78B0775428D1F924D45E9299D78C357CCFC9DD0D96EC1B"
+    },
+    {
+      "arquivo": "backend/composer.json",
+      "sha256": "09F16EF1D8DF76E554CA3D527FA9E80D90F3FE20CA3B63369DCC374202AC1178"
+    },
+    {
+      "arquivo": "backend/composer.lock",
+      "sha256": "C4B5B403C47298843D4EA842C6439FD1C324E37AA21A8B47C39C02D6DAC72271"
+    },
+    {
+      "arquivo": "backend/README.md",
+      "sha256": "B51EDDA1E6F25DC7F1BC8432D1F9570D942C8437E55DAEE5513DF38801F036D0"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_202649_Salon Soft.jpg",
+      "sha256": "E26BF3A3DC7729D52F393B365A55802F14367DE3E0BD882000D8DF4C85C262F6"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_202649_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_202728_Salon Soft.jpg",
+      "sha256": "6CEA32DFC80AA8D43A24ECA1C6D951C01546B889FAEB82652CE08661426AE798"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_202728_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_202836_Salon Soft.jpg",
+      "sha256": "630CD6E5CB32EA76FFCF4A50737CE95855D12BB5F962CCD45324823C7BB42B49"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_202836_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_202852_Salon Soft.jpg",
+      "sha256": "F436468CA96588753234022F8099A44E897EBB67DEB076B700BA0CA4DD3A6191"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_202852_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203012_Salon Soft.jpg",
+      "sha256": "8A839E00C7B36CEF0D273501F3059719B3AD51A10684C9C3E3E621AC5E4AC31F"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203012_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203023_Salon Soft.jpg",
+      "sha256": "0417C465C1FBEDF78FC1A9935317BB10DC529C51B07F2E5C1AEA1EE55F6B76EF"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203023_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203112_Salon Soft.jpg",
+      "sha256": "5F0DB35210B64FE5F9A6D898DA30B7692E445664440B8207EE9FC9795BCD472D"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203112_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203142_Salon Soft.jpg",
+      "sha256": "23C0F2FBCFC7740D64C1D580E35372282BA3BE0F21673898B343D49130576ACF"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203142_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203215_Salon Soft.jpg",
+      "sha256": "1629BA6A76F6006A73F91D8AACA417A6C674D6E31CAC69D8B555C2EEF8253D2F"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203215_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203220_Salon Soft.jpg",
+      "sha256": "C4B0AF2647897D72A7C40B64382584539643CDD55B18C4C9B1EDED48EF6FDFF4"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203220_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203255_Salon Soft.jpg",
+      "sha256": "DDACD3A5AB16778043FAF2E517548E66D200982B455F3313A7F36CD8D4F718B8"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203255_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203300_Salon Soft.jpg",
+      "sha256": "60D5AC8A8630837944DD76A4F97B681F35236830ECFDCBBEA6900DA4A6C3D338"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203300_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203312_Salon Soft.jpg",
+      "sha256": "30C8B9808E2BF015C36906B8B70336D6B21CAE7C93564ACEBE77ED3F7382BA75"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203312_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203315_Salon Soft.jpg",
+      "sha256": "615D7911F4EEF345CBADDEDAC356E9981AF550DDDE7AF21366B07AB52397FD28"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203315_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203320_Salon Soft.jpg",
+      "sha256": "693373EA14C0EC9FB8197F62741BA86D60C78E71F20033CBDCA45370D85EE16F"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203320_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203324_Salon Soft.jpg",
+      "sha256": "789075A0AC0760D599690EBE16F09235512C7FC3D204A30970B7B2DBEF76951E"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203324_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203338_Salon Soft.jpg",
+      "sha256": "FB7B3171E756F7B3D73497E00ACD269D048DE2C30BD16150457350961DC7A2CC"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203338_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203355_Salon Soft.jpg",
+      "sha256": "97EE9B71129057F234CB2CF5E2E8FCCE47E9F25B7683E25CDBB0294A4842A98A"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203355_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203406_Salon Soft.jpg",
+      "sha256": "C94365560B394331E0F7E47EF9C1F0937FF661699FB14B72C86F8C2CA22DB3FC"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203406_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203427_Salon Soft.jpg",
+      "sha256": "5DA1C5F985156E40A6C216E709193E2E0A959BBECD2822EA0EE64672579A0E4D"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203427_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203551_Salon Soft.jpg",
+      "sha256": "F018D3FE26CB04F184C09511EB549A18A19DFB3EC9C4211E1EBE4909FCA54CD6"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203551_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203555_Salon Soft.jpg",
+      "sha256": "2045BD6C3252D8A4BCBC62613171B61B328867C58C4E9E380C511911D8374BBE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203555_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203603_Salon Soft.jpg",
+      "sha256": "7FACAECFD406418AB038D9A64CF18088EFDD9C123356044A81495A024CBE715B"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203603_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203609_Salon Soft.jpg",
+      "sha256": "E563D607E9AA3301E559C8326EC8ECEFA18E7236E7C62BFE64C1DD66FAB05075"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203609_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203630_Salon Soft.jpg",
+      "sha256": "25B2BBEC5E27A9D3A6A27DAF5F780362C3A2AAEFDDAC8337282636D6EE9E61BE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203630_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203657_Salon Soft.jpg",
+      "sha256": "A2DBBA1F28F66D1CF1561026F551BB0F0AF32268E6CA18118B2325CF7D93C0A3"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203657_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203702_Salon Soft.jpg",
+      "sha256": "258A252C6BCEA05D1F489A1A31F9B5E9829088ECE82F3F370D8E6F3B3E2C3A09"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203702_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203712_Salon Soft.jpg",
+      "sha256": "10A8ABA63071F6162E3539192CE39FC893F72E0604D47F4C7838A55A17E78408"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203712_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203729_Salon Soft.jpg",
+      "sha256": "710C76F50FF69B2D05F44BE8AF7EC990E3155A69F3F1872DFD8F9915F3CFD939"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203729_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203753_Salon Soft.jpg",
+      "sha256": "BE0E7B2F5676F61758870F3ADA50633E106EDC3B35EEBAD1C71CF99A04CED796"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203753_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203807_Salon Soft.jpg",
+      "sha256": "9FD78BB57841CFB7DC9B906D12C985138A3858F66E9A3371D1D4639A7D992C9C"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203807_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203815_Salon Soft.jpg",
+      "sha256": "46AFEF148E2A7FDE78B6B63C4B7300160BAD0630777C9957685CD91CAABF480B"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203815_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203825_Salon Soft.jpg",
+      "sha256": "441EC1441E2CD463CBB581846BA596450CADCF22473A5741AC0CD4C662FA1425"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203825_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203850_Salon Soft.jpg",
+      "sha256": "B899F64AD1C62494A580AD9F526E3EBB78DDB7808EF9A8DB3B84BB73688D5FA1"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203850_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203901_Salon Soft.jpg",
+      "sha256": "19E166E8C96CE228DC5AB89C0F808C7805D83B26D768B0C26966F210B514C17D"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203901_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203910_Salon Soft.jpg",
+      "sha256": "2AA63EF5F57E98E13A3215EB60DF507369249FFCB2F25EC8D0C5F15C24E44CA6"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203910_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203919_Salon Soft.jpg",
+      "sha256": "27C3BF9D62FCFD8AD90301B0DDB2F1CE99A5F1E052854D7544E305DE034C6681"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203919_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203925_Salon Soft.jpg",
+      "sha256": "E30DADBAF3FA855A670926402834B8BC282C57B94BE37B808BECFF41C69C363A"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203925_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203941_Salon Soft.jpg",
+      "sha256": "18538D3D1EA27CB761A1C7544CDE3B6995B0D1FB416E46BCE0F020142AF81263"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203941_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203946_Salon Soft.jpg",
+      "sha256": "CB4CC11E0D592B6567D46DD412A6A27A96B0CFE477CF4FC4B024BC8CAA5497C6"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_203946_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204003_Salon Soft.jpg",
+      "sha256": "E405E39097966D1ADE20E83B11E81F7EDA33DF0DA4AAE8640EDF6BDEFF610C70"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204003_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204016_Salon Soft.jpg",
+      "sha256": "93C5E315E9EEBECDF46C2641D658577DE59ADE7388B45565899E8DD976885D2D"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204016_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204048_Salon Soft.jpg",
+      "sha256": "89F1E5ADF2725C3E1D7D28ACFD39C8F627C1E5DB10A38584144DEF84EAD059AE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204048_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204102_Salon Soft.jpg",
+      "sha256": "EF7108441242F3BA4E60D776073A2C0D6D980D69B58C4D597CAD74EC5A1BD458"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204102_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204110_Salon Soft.jpg",
+      "sha256": "9B717F9705F6BF29557F6ECBDAC8EA703DBC97C987C8A71A2FA4BFB1DA68378B"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204110_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204117_Salon Soft.jpg",
+      "sha256": "90B6CCF923B01AD037FF174B3ECA053BAC13CF59B76DE0B312D740B240EFAA1E"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204117_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204121_Salon Soft.jpg",
+      "sha256": "BB51FB1E1120293B6D1E4C23DCA719560326DCAF6754EC4BB6F0250C92652CEC"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204121_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204207_Salon Soft.jpg",
+      "sha256": "E84D6E9D603A686E0E825295AC66B237F78C314198447326EB2A15A06379EFA0"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204207_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204213_Salon Soft.jpg",
+      "sha256": "2EDE363BD2128B24B09D01A242340956AA51842853A7D0C0C098C2B1304CFABA"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204213_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204230_Salon Soft.jpg",
+      "sha256": "6BBCF9BCFE31112BAC15F83FB86040B87FC242CD53B5CC2C23B169864CBA8BEE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204230_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204234_Salon Soft.jpg",
+      "sha256": "D7C82E302D3B18D742C30E47FC1A46FF5EC244D02395E1D8E5542593809D839D"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204234_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204249_Salon Soft.jpg",
+      "sha256": "F98EB80F41DFCBF9985F813309002A9930E326461FFEB7DED03314898FA01072"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204249_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204300_Salon Soft.jpg",
+      "sha256": "69983995643586CDE5F25F784F221806E5697FC2BCC1176BB3A35518CA42F8C5"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204300_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204306_Salon Soft.jpg",
+      "sha256": "35AE1688AC94027BD498953A79E0B08F071AE174CC644C34F051D2215B663941"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204306_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204324_Salon Soft.jpg",
+      "sha256": "F59E5B6FAC82B7F24CFF3E98B56DD2FB5A4040B86223615D044E0E432DC7545C"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204324_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204507_Salon Soft.jpg",
+      "sha256": "C03FCBDF881BDB85F397E577908E1C06C120F0231ED83E4B345018050FCD6A90"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204507_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204510_Salon Soft.jpg",
+      "sha256": "D0004DAD835DB6B775B27CD191EAD117597EDB4B35EEFF6DCD57ACCEF4D0727E"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204510_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204514_Salon Soft.jpg",
+      "sha256": "824379C30D0A6623A8F1A780E4F1B27F1854E93B8949D98591E42F9A7D24B38E"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204514_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204518_Salon Soft.jpg",
+      "sha256": "6AB05391E8DEB6D2E3D31068BF63EE2701758A3A9FEDACD25F65BE2C6A34644C"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204518_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204524_Salon Soft.jpg",
+      "sha256": "633C1241AC82130EC50332BF21EB1E9FFCCC4351A77BFB862B5AA040DD4DFD02"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204524_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204530_Salon Soft.jpg",
+      "sha256": "D0DE751B3E26077063F404C40BDF82A5BCC481FF6356E89A9955813908BEBF6D"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204530_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204555_Salon Soft.jpg",
+      "sha256": "BC6264B06783AE72722ED5EA00B70C8E0A9C0EA398390EA1041BD6F8767CE9A0"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204555_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204609_Salon Soft.jpg",
+      "sha256": "38444DBDEA3BE6B247D1CC7F980485049755A08ADA8DF01B9643FC73BC8A8872"
+    },
+    {
+      "arquivo": "mobile/Screenshot_20261127_204609_Salon Soft.jpgZone.Identifier",
+      "sha256": "B952D24CF701BC4E7A7D21E1AE85C611824E80579A89836C0CB49B193446CCFE"
+    },
+    {
+      "arquivo": "scripts/backup-db.php",
+      "sha256": "9BA1700F2035ECAA367BCAFEA7E0BFC936899C391E7E86FBAD2ED7A0AEB714B8"
+    },
+    {
+      "arquivo": "scripts/RESTAURAR.md",
+      "sha256": "21BD3FCC7DB7121F791084F287084078ECCAFDCF6606CFC6FD6A9CF7FD8D92E3"
+    },
+    {
+      "arquivo": "web/1.png",
+      "sha256": "6F52428A4E90BF9195F146DD0812A6072BD425B2A269558F2903C4400E58C97F"
+    },
+    {
+      "arquivo": "web/2.png",
+      "sha256": "9F6BBB3AFA039F63485DC05FC8819CD08F722A132D302B0FBE380BA3F4DC3419"
+    },
+    {
+      "arquivo": "web/3.png",
+      "sha256": "483DF9E73651203B7C35EEFDF681DDA8FC05ED6A18AD17CDE723F03C1F639C7E"
+    },
+    {
+      "arquivo": "web/4.png",
+      "sha256": "86288B8F783A2C964AB5399108E3E08BA0C8F424C71C77FC33C5B16DC58D1468"
+    },
+    {
+      "arquivo": "web/5.png",
+      "sha256": "82D5239B61C6F90681A9F4CE2778EB95DE16FFA77F51E2749FC4B6E8B0C44009"
+    },
+    {
+      "arquivo": "web/6.png",
+      "sha256": "DA6DFA1EF0C680A6BEEAB90AB9D292A1406021CFE48DE8233670CC7D3E798005"
+    },
+    {
+      "arquivo": "web/7.png",
+      "sha256": "28CC05FA96C12E66AB72F3A13F422C5C059D89F867CADC75BFC173F55E521CCC"
+    },
+    {
+      "arquivo": "web/Screenshot_1.png",
+      "sha256": "1C681A6A91AE3C042555F68A149719D442EF6CCD1B1473E0D3D093E2056E2E8D"
+    },
+    {
+      "arquivo": "AGENTS.md",
+      "sha256": "4D5266F16FCD3F3C55BD675381833B06C2E2ECDC96FEC81DCDAF4EA59CD70D65"
+    },
+    {
+      "arquivo": "backup.ps1",
+      "sha256": "F8DFAAFF3FFCCB9A66E5D4F3C22BFC93E396739CC9317EDA43E040089FCE623F"
+    },
+    {
+      "arquivo": "capa-agenda.webp",
+      "sha256": "3C44B2F48184CF96836CE859BB02A61E9D01E7A3F0282912F6423BB911FEF4E5"
+    },
+    {
+      "arquivo": "decisoes-de-interface.md",
+      "sha256": "C3D196EFF0A4F01D6615CBD9F721AC9E20532074BDA74AAE8E088BDF6FCF5887"
+    },
+    {
+      "arquivo": "fundo_mobile.png",
+      "sha256": "24D6AA9A1230C0F14D6A3553116A5AA8D66FE6440EE3625970B18C875847C9DB"
+    },
+    {
+      "arquivo": "fundo_web.png",
+      "sha256": "02B353956190D9F8209309DE9A021BB25DBCA6272CBCD55297B2F3F15C82FF8C"
+    },
+    {
+      "arquivo": "fundo.jpg",
+      "sha256": "B2C1A85BF9CF350B2B722B29E344B0E0DACCCBB0A81D1052EA86720504516EB1"
+    },
+    {
+      "arquivo": "iniciar.ps1",
+      "sha256": "F4BE4903FCFCB83FA5DCE0FCFE872495AFD661C984B03764FA915BFCEB989C61"
+    },
+    {
+      "arquivo": "modelo_template_mobile.png",
+      "sha256": "0925569F84B404BD5D745F75EA8BCB0ECC5CDCD1CE2EBA79F36F26A393F5D87E"
+    },
+    {
+      "arquivo": "php.ini",
+      "sha256": "5C4893E50E3BE1DD632BBF962FEB076C4E19321BC2BC3F632B862E90D72F0BE7"
+    },
+    {
+      "arquivo": "requisitos.md",
+      "sha256": "090B1707D6A731F2393D78ABAD0E8EB3CE2FF0C30026E8A83933DA6F3CC912D5"
+    },
+    {
+      "arquivo": "schema.sql",
+      "sha256": "2A7EC989323F12C2F81135684F3BFFD334E69826533A005DAE866CD47E952058"
+    },
+    {
+      "arquivo": "tecnologia-e-primeiros-passos.md",
+      "sha256": "521EAA9A446C63895C5AC3471DF5226D959F008056DABC37EAD12E4E8F691EF7"
+    }
+  ],
+  "dumpSha256": "7AAB1CC607D0433BF356A97935C05CFEE041C9CD62177114636CEDC9DC49EAD6",
+  "zipSha256": "26BDA11487F4EDA0E70DB9F25D44251BAC79481DA7235BAC082837E61E8D00A3",
+  "verificacao": "ZIP e hashes conferidos; pg_restore --list aprovado. Restauração não executada."
+}

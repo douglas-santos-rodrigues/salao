@@ -1,0 +1,551 @@
+;
+; Archive created at 2026-12-02 14:21:26
+;     dbname: barbearia
+;     TOC Entries: 540
+;     Compression: gzip
+;     Dump Version: 1.15-0
+;     Format: CUSTOM
+;     Integer: 4 bytes
+;     Offset: 8 bytes
+;     Dumped from database version: 16.3
+;     Dumped by pg_dump version: 16.3
+;
+;
+; Selected TOC Entries:
+;
+2; 3079 18591 EXTENSION - btree_gist 
+6161; 0 0 COMMENT - EXTENSION btree_gist 
+269; 1259 19861 TABLE public agendamento_servicos barbearia
+268; 1259 19860 SEQUENCE public agendamento_servicos_id_seq barbearia
+267; 1259 19816 TABLE public agendamentos barbearia
+266; 1259 19815 SEQUENCE public agendamentos_id_seq barbearia
+318; 1259 20564 TABLE public api_tokens barbearia
+223; 1259 19273 TABLE public assinaturas barbearia
+222; 1259 19272 SEQUENCE public assinaturas_id_seq barbearia
+309; 1259 20488 TABLE public auditoria barbearia
+308; 1259 20487 SEQUENCE public auditoria_id_seq barbearia
+263; 1259 19775 TABLE public ausencias barbearia
+262; 1259 19774 SEQUENCE public ausencias_id_seq barbearia
+319; 1259 27441 TABLE public cadastros_empresa barbearia
+271; 1259 19892 TABLE public caixas barbearia
+270; 1259 19891 SEQUENCE public caixas_id_seq barbearia
+239; 1259 19477 TABLE public categorias barbearia
+281; 1259 20084 TABLE public categorias_despesa barbearia
+280; 1259 20083 SEQUENCE public categorias_despesa_id_seq barbearia
+238; 1259 19476 SEQUENCE public categorias_id_seq barbearia
+291; 1259 20232 TABLE public cliente_pacote_itens barbearia
+290; 1259 20231 SEQUENCE public cliente_pacote_itens_id_seq barbearia
+289; 1259 20197 TABLE public cliente_pacotes barbearia
+288; 1259 20196 SEQUENCE public cliente_pacotes_id_seq barbearia
+233; 1259 19398 TABLE public clientes barbearia
+232; 1259 19397 SEQUENCE public clientes_id_seq barbearia
+275; 1259 19956 TABLE public comanda_itens barbearia
+274; 1259 19955 SEQUENCE public comanda_itens_id_seq barbearia
+273; 1259 19917 TABLE public comandas barbearia
+272; 1259 19916 SEQUENCE public comandas_id_seq barbearia
+295; 1259 20291 TABLE public comissoes barbearia
+294; 1259 20290 SEQUENCE public comissoes_id_seq barbearia
+255; 1259 19686 TABLE public config_agendamento barbearia
+254; 1259 19685 SEQUENCE public config_agendamento_id_seq barbearia
+225; 1259 19298 TABLE public configuracoes barbearia
+224; 1259 19297 SEQUENCE public configuracoes_id_seq barbearia
+293; 1259 20261 TABLE public consumos_pacote barbearia
+292; 1259 20260 SEQUENCE public consumos_pacote_id_seq barbearia
+321; 1259 27451 TABLE public convites_equipe barbearia
+320; 1259 27450 SEQUENCE public convites_equipe_id_seq barbearia
+303; 1259 20401 TABLE public descontos_vale barbearia
+302; 1259 20400 SEQUENCE public descontos_vale_id_seq barbearia
+285; 1259 20133 TABLE public despesa_pagamentos barbearia
+284; 1259 20132 SEQUENCE public despesa_pagamentos_id_seq barbearia
+283; 1259 20102 TABLE public despesas barbearia
+282; 1259 20101 SEQUENCE public despesas_id_seq barbearia
+219; 1259 19242 TABLE public empresas barbearia
+218; 1259 19241 SEQUENCE public empresas_id_seq barbearia
+317; 1259 20551 TABLE public failed_jobs barbearia
+316; 1259 20550 SEQUENCE public failed_jobs_id_seq barbearia
+6162; 0 0 SEQUENCE OWNED BY public failed_jobs_id_seq barbearia
+261; 1259 19757 TABLE public feriados barbearia
+260; 1259 19756 SEQUENCE public feriados_id_seq barbearia
+245; 1259 19555 TABLE public fornecedores barbearia
+244; 1259 19554 SEQUENCE public fornecedores_id_seq barbearia
+237; 1259 19450 TABLE public horarios_profissional barbearia
+236; 1259 19449 SEQUENCE public horarios_profissional_id_seq barbearia
+315; 1259 20543 TABLE public job_batches barbearia
+314; 1259 20534 TABLE public jobs barbearia
+313; 1259 20533 SEQUENCE public jobs_id_seq barbearia
+6163; 0 0 SEQUENCE OWNED BY public jobs_id_seq barbearia
+301; 1259 20373 TABLE public liquidacoes_comissao barbearia
+300; 1259 20372 SEQUENCE public liquidacoes_comissao_id_seq barbearia
+217; 1259 18585 TABLE public migrations barbearia
+216; 1259 18584 SEQUENCE public migrations_id_seq barbearia
+6164; 0 0 SEQUENCE OWNED BY public migrations_id_seq barbearia
+307; 1259 20469 TABLE public modelos_mensagem barbearia
+306; 1259 20468 SEQUENCE public modelos_mensagem_id_seq barbearia
+305; 1259 20431 TABLE public movimentos_caixa barbearia
+304; 1259 20430 SEQUENCE public movimentos_caixa_id_seq barbearia
+279; 1259 20045 TABLE public movimentos_cliente barbearia
+278; 1259 20044 SEQUENCE public movimentos_cliente_id_seq barbearia
+287; 1259 20158 TABLE public movimentos_estoque barbearia
+286; 1259 20157 SEQUENCE public movimentos_estoque_id_seq barbearia
+253; 1259 19657 TABLE public pacote_servicos barbearia
+252; 1259 19656 SEQUENCE public pacote_servicos_id_seq barbearia
+251; 1259 19635 TABLE public pacotes barbearia
+250; 1259 19634 SEQUENCE public pacotes_id_seq barbearia
+277; 1259 20011 TABLE public pagamentos barbearia
+299; 1259 20349 TABLE public pagamentos_comissao barbearia
+298; 1259 20348 SEQUENCE public pagamentos_comissao_id_seq barbearia
+276; 1259 20010 SEQUENCE public pagamentos_id_seq barbearia
+227; 1259 19329 TABLE public perfis barbearia
+226; 1259 19328 SEQUENCE public perfis_id_seq barbearia
+229; 1259 19347 TABLE public permissoes_perfil barbearia
+228; 1259 19346 SEQUENCE public permissoes_perfil_id_seq barbearia
+221; 1259 19258 TABLE public planos barbearia
+220; 1259 19257 SEQUENCE public planos_id_seq barbearia
+323; 1259 68157 TABLE public portal_desafios barbearia
+322; 1259 68156 SEQUENCE public portal_desafios_id_seq barbearia
+6165; 0 0 SEQUENCE OWNED BY public portal_desafios_id_seq barbearia
+259; 1259 19731 TABLE public preferencias_usuario barbearia
+258; 1259 19730 SEQUENCE public preferencias_usuario_id_seq barbearia
+249; 1259 19607 TABLE public produto_fornecedores barbearia
+248; 1259 19606 SEQUENCE public produto_fornecedores_id_seq barbearia
+247; 1259 19572 TABLE public produtos barbearia
+246; 1259 19571 SEQUENCE public produtos_id_seq barbearia
+235; 1259 19418 TABLE public profissionais barbearia
+234; 1259 19417 SEQUENCE public profissionais_id_seq barbearia
+257; 1259 19708 TABLE public profissionais_online barbearia
+256; 1259 19707 SEQUENCE public profissionais_online_id_seq barbearia
+243; 1259 19525 TABLE public profissional_servicos barbearia
+242; 1259 19524 SEQUENCE public profissional_servicos_id_seq barbearia
+265; 1259 19798 TABLE public recorrencias barbearia
+264; 1259 19797 SEQUENCE public recorrencias_id_seq barbearia
+241; 1259 19496 TABLE public servicos barbearia
+240; 1259 19495 SEQUENCE public servicos_id_seq barbearia
+231; 1259 19372 TABLE public usuarios barbearia
+230; 1259 19371 SEQUENCE public usuarios_id_seq barbearia
+297; 1259 20325 TABLE public vales barbearia
+296; 1259 20324 SEQUENCE public vales_id_seq barbearia
+310; 1259 20519 VIEW public vw_estoque barbearia
+311; 1259 20524 VIEW public vw_saldos_cliente barbearia
+312; 1259 20529 VIEW public vw_totais_comanda barbearia
+5367; 2604 20554 DEFAULT public failed_jobs id barbearia
+5366; 2604 20537 DEFAULT public jobs id barbearia
+5233; 2604 18588 DEFAULT public migrations id barbearia
+5371; 2604 68160 DEFAULT public portal_desafios id barbearia
+6103; 0 19861 TABLE DATA public agendamento_servicos barbearia
+6101; 0 19816 TABLE DATA public agendamentos barbearia
+6149; 0 20564 TABLE DATA public api_tokens barbearia
+6057; 0 19273 TABLE DATA public assinaturas barbearia
+6143; 0 20488 TABLE DATA public auditoria barbearia
+6097; 0 19775 TABLE DATA public ausencias barbearia
+6150; 0 27441 TABLE DATA public cadastros_empresa barbearia
+6105; 0 19892 TABLE DATA public caixas barbearia
+6073; 0 19477 TABLE DATA public categorias barbearia
+6115; 0 20084 TABLE DATA public categorias_despesa barbearia
+6125; 0 20232 TABLE DATA public cliente_pacote_itens barbearia
+6123; 0 20197 TABLE DATA public cliente_pacotes barbearia
+6067; 0 19398 TABLE DATA public clientes barbearia
+6109; 0 19956 TABLE DATA public comanda_itens barbearia
+6107; 0 19917 TABLE DATA public comandas barbearia
+6129; 0 20291 TABLE DATA public comissoes barbearia
+6089; 0 19686 TABLE DATA public config_agendamento barbearia
+6059; 0 19298 TABLE DATA public configuracoes barbearia
+6127; 0 20261 TABLE DATA public consumos_pacote barbearia
+6152; 0 27451 TABLE DATA public convites_equipe barbearia
+6137; 0 20401 TABLE DATA public descontos_vale barbearia
+6119; 0 20133 TABLE DATA public despesa_pagamentos barbearia
+6117; 0 20102 TABLE DATA public despesas barbearia
+6053; 0 19242 TABLE DATA public empresas barbearia
+6148; 0 20551 TABLE DATA public failed_jobs barbearia
+6095; 0 19757 TABLE DATA public feriados barbearia
+6079; 0 19555 TABLE DATA public fornecedores barbearia
+6071; 0 19450 TABLE DATA public horarios_profissional barbearia
+6146; 0 20543 TABLE DATA public job_batches barbearia
+6145; 0 20534 TABLE DATA public jobs barbearia
+6135; 0 20373 TABLE DATA public liquidacoes_comissao barbearia
+6051; 0 18585 TABLE DATA public migrations barbearia
+6141; 0 20469 TABLE DATA public modelos_mensagem barbearia
+6139; 0 20431 TABLE DATA public movimentos_caixa barbearia
+6113; 0 20045 TABLE DATA public movimentos_cliente barbearia
+6121; 0 20158 TABLE DATA public movimentos_estoque barbearia
+6087; 0 19657 TABLE DATA public pacote_servicos barbearia
+6085; 0 19635 TABLE DATA public pacotes barbearia
+6111; 0 20011 TABLE DATA public pagamentos barbearia
+6133; 0 20349 TABLE DATA public pagamentos_comissao barbearia
+6061; 0 19329 TABLE DATA public perfis barbearia
+6063; 0 19347 TABLE DATA public permissoes_perfil barbearia
+6055; 0 19258 TABLE DATA public planos barbearia
+6154; 0 68157 TABLE DATA public portal_desafios barbearia
+6093; 0 19731 TABLE DATA public preferencias_usuario barbearia
+6083; 0 19607 TABLE DATA public produto_fornecedores barbearia
+6081; 0 19572 TABLE DATA public produtos barbearia
+6069; 0 19418 TABLE DATA public profissionais barbearia
+6091; 0 19708 TABLE DATA public profissionais_online barbearia
+6077; 0 19525 TABLE DATA public profissional_servicos barbearia
+6099; 0 19798 TABLE DATA public recorrencias barbearia
+6075; 0 19496 TABLE DATA public servicos barbearia
+6065; 0 19372 TABLE DATA public usuarios barbearia
+6131; 0 20325 TABLE DATA public vales barbearia
+6166; 0 0 SEQUENCE SET public agendamento_servicos_id_seq barbearia
+6167; 0 0 SEQUENCE SET public agendamentos_id_seq barbearia
+6168; 0 0 SEQUENCE SET public assinaturas_id_seq barbearia
+6169; 0 0 SEQUENCE SET public auditoria_id_seq barbearia
+6170; 0 0 SEQUENCE SET public ausencias_id_seq barbearia
+6171; 0 0 SEQUENCE SET public caixas_id_seq barbearia
+6172; 0 0 SEQUENCE SET public categorias_despesa_id_seq barbearia
+6173; 0 0 SEQUENCE SET public categorias_id_seq barbearia
+6174; 0 0 SEQUENCE SET public cliente_pacote_itens_id_seq barbearia
+6175; 0 0 SEQUENCE SET public cliente_pacotes_id_seq barbearia
+6176; 0 0 SEQUENCE SET public clientes_id_seq barbearia
+6177; 0 0 SEQUENCE SET public comanda_itens_id_seq barbearia
+6178; 0 0 SEQUENCE SET public comandas_id_seq barbearia
+6179; 0 0 SEQUENCE SET public comissoes_id_seq barbearia
+6180; 0 0 SEQUENCE SET public config_agendamento_id_seq barbearia
+6181; 0 0 SEQUENCE SET public configuracoes_id_seq barbearia
+6182; 0 0 SEQUENCE SET public consumos_pacote_id_seq barbearia
+6183; 0 0 SEQUENCE SET public convites_equipe_id_seq barbearia
+6184; 0 0 SEQUENCE SET public descontos_vale_id_seq barbearia
+6185; 0 0 SEQUENCE SET public despesa_pagamentos_id_seq barbearia
+6186; 0 0 SEQUENCE SET public despesas_id_seq barbearia
+6187; 0 0 SEQUENCE SET public empresas_id_seq barbearia
+6188; 0 0 SEQUENCE SET public failed_jobs_id_seq barbearia
+6189; 0 0 SEQUENCE SET public feriados_id_seq barbearia
+6190; 0 0 SEQUENCE SET public fornecedores_id_seq barbearia
+6191; 0 0 SEQUENCE SET public horarios_profissional_id_seq barbearia
+6192; 0 0 SEQUENCE SET public jobs_id_seq barbearia
+6193; 0 0 SEQUENCE SET public liquidacoes_comissao_id_seq barbearia
+6194; 0 0 SEQUENCE SET public migrations_id_seq barbearia
+6195; 0 0 SEQUENCE SET public modelos_mensagem_id_seq barbearia
+6196; 0 0 SEQUENCE SET public movimentos_caixa_id_seq barbearia
+6197; 0 0 SEQUENCE SET public movimentos_cliente_id_seq barbearia
+6198; 0 0 SEQUENCE SET public movimentos_estoque_id_seq barbearia
+6199; 0 0 SEQUENCE SET public pacote_servicos_id_seq barbearia
+6200; 0 0 SEQUENCE SET public pacotes_id_seq barbearia
+6201; 0 0 SEQUENCE SET public pagamentos_comissao_id_seq barbearia
+6202; 0 0 SEQUENCE SET public pagamentos_id_seq barbearia
+6203; 0 0 SEQUENCE SET public perfis_id_seq barbearia
+6204; 0 0 SEQUENCE SET public permissoes_perfil_id_seq barbearia
+6205; 0 0 SEQUENCE SET public planos_id_seq barbearia
+6206; 0 0 SEQUENCE SET public portal_desafios_id_seq barbearia
+6207; 0 0 SEQUENCE SET public preferencias_usuario_id_seq barbearia
+6208; 0 0 SEQUENCE SET public produto_fornecedores_id_seq barbearia
+6209; 0 0 SEQUENCE SET public produtos_id_seq barbearia
+6210; 0 0 SEQUENCE SET public profissionais_id_seq barbearia
+6211; 0 0 SEQUENCE SET public profissionais_online_id_seq barbearia
+6212; 0 0 SEQUENCE SET public profissional_servicos_id_seq barbearia
+6213; 0 0 SEQUENCE SET public recorrencias_id_seq barbearia
+6214; 0 0 SEQUENCE SET public servicos_id_seq barbearia
+6215; 0 0 SEQUENCE SET public usuarios_id_seq barbearia
+6216; 0 0 SEQUENCE SET public vales_id_seq barbearia
+5605; 2606 20511 CONSTRAINT public agendamentos agenda_sem_sobreposicao barbearia
+5619; 2606 19873 CONSTRAINT public agendamento_servicos agendamento_servicos_empresa_id_id_key barbearia
+5621; 2606 19871 CONSTRAINT public agendamento_servicos agendamento_servicos_pkey barbearia
+5607; 2606 19834 CONSTRAINT public agendamentos agendamentos_empresa_id_chave_operacao_key barbearia
+5609; 2606 19832 CONSTRAINT public agendamentos agendamentos_empresa_id_id_key barbearia
+5611; 2606 19836 CONSTRAINT public agendamentos agendamentos_empresa_id_recorrencia_id_inicio_key barbearia
+5613; 2606 19830 CONSTRAINT public agendamentos agendamentos_pkey barbearia
+5782; 2606 20575 CONSTRAINT public api_tokens api_tokens_pkey barbearia
+5466; 2606 19286 CONSTRAINT public assinaturas assinaturas_empresa_id_id_key barbearia
+5468; 2606 19284 CONSTRAINT public assinaturas assinaturas_pkey barbearia
+5766; 2606 20498 CONSTRAINT public auditoria auditoria_empresa_id_id_key barbearia
+5768; 2606 20496 CONSTRAINT public auditoria auditoria_pkey barbearia
+5596; 2606 19785 CONSTRAINT public ausencias ausencias_empresa_id_id_key barbearia
+5598; 2606 19783 CONSTRAINT public ausencias ausencias_pkey barbearia
+5784; 2606 27447 CONSTRAINT public cadastros_empresa cadastros_empresa_pkey barbearia
+5786; 2606 27449 CONSTRAINT public cadastros_empresa cadastros_empresa_token_hash_key barbearia
+5625; 2606 19904 CONSTRAINT public caixas caixas_empresa_id_id_key barbearia
+5627; 2606 19902 CONSTRAINT public caixas caixas_pkey barbearia
+5666; 2606 20093 CONSTRAINT public categorias_despesa categorias_despesa_empresa_id_id_key barbearia
+5668; 2606 20095 CONSTRAINT public categorias_despesa categorias_despesa_empresa_id_nome_key barbearia
+5670; 2606 20091 CONSTRAINT public categorias_despesa categorias_despesa_pkey barbearia
+5520; 2606 19487 CONSTRAINT public categorias categorias_empresa_id_id_key barbearia
+5522; 2606 19489 CONSTRAINT public categorias categorias_empresa_id_tipo_nome_key barbearia
+5524; 2606 19485 CONSTRAINT public categorias categorias_pkey barbearia
+5701; 2606 20242 CONSTRAINT public cliente_pacote_itens cliente_pacote_itens_empresa_id_cliente_pacote_id_servico_i_key barbearia
+5703; 2606 20240 CONSTRAINT public cliente_pacote_itens cliente_pacote_itens_empresa_id_id_key barbearia
+5705; 2606 20238 CONSTRAINT public cliente_pacote_itens cliente_pacote_itens_pkey barbearia
+5692; 2606 20207 CONSTRAINT public cliente_pacotes cliente_pacotes_empresa_id_comanda_item_id_key barbearia
+5694; 2606 20205 CONSTRAINT public cliente_pacotes cliente_pacotes_empresa_id_id_key barbearia
+5696; 2606 20203 CONSTRAINT public cliente_pacotes cliente_pacotes_pkey barbearia
+5499; 2606 19411 CONSTRAINT public clientes clientes_empresa_id_id_key barbearia
+5501; 2606 19409 CONSTRAINT public clientes clientes_pkey barbearia
+5641; 2606 19974 CONSTRAINT public comanda_itens comanda_itens_empresa_id_id_key barbearia
+5643; 2606 19972 CONSTRAINT public comanda_itens comanda_itens_pkey barbearia
+5631; 2606 19931 CONSTRAINT public comandas comandas_empresa_id_agendamento_id_key barbearia
+5633; 2606 19929 CONSTRAINT public comandas comandas_empresa_id_id_key barbearia
+5635; 2606 19927 CONSTRAINT public comandas comandas_pkey barbearia
+5717; 2606 20306 CONSTRAINT public comissoes comissoes_empresa_id_comanda_item_id_profissional_id_key barbearia
+5719; 2606 20304 CONSTRAINT public comissoes comissoes_empresa_id_id_key barbearia
+5721; 2606 20302 CONSTRAINT public comissoes comissoes_pkey barbearia
+5570; 2606 19699 CONSTRAINT public config_agendamento config_agendamento_empresa_id_id_key barbearia
+5572; 2606 19701 CONSTRAINT public config_agendamento config_agendamento_empresa_id_key barbearia
+5574; 2606 19697 CONSTRAINT public config_agendamento config_agendamento_pkey barbearia
+5471; 2606 19320 CONSTRAINT public configuracoes configuracoes_empresa_id_id_key barbearia
+5473; 2606 19322 CONSTRAINT public configuracoes configuracoes_empresa_id_key barbearia
+5475; 2606 19318 CONSTRAINT public configuracoes configuracoes_pkey barbearia
+5709; 2606 20272 CONSTRAINT public consumos_pacote consumos_pacote_empresa_id_comanda_item_id_key barbearia
+5711; 2606 20270 CONSTRAINT public consumos_pacote consumos_pacote_empresa_id_id_key barbearia
+5713; 2606 20268 CONSTRAINT public consumos_pacote consumos_pacote_pkey barbearia
+5788; 2606 27462 CONSTRAINT public convites_equipe convites_equipe_pkey barbearia
+5790; 2606 27464 CONSTRAINT public convites_equipe convites_equipe_token_hash_key barbearia
+5743; 2606 20410 CONSTRAINT public descontos_vale descontos_vale_empresa_id_id_key barbearia
+5745; 2606 20412 CONSTRAINT public descontos_vale descontos_vale_empresa_id_pagamento_comissao_id_vale_id_key barbearia
+5747; 2606 20408 CONSTRAINT public descontos_vale descontos_vale_pkey barbearia
+5678; 2606 20145 CONSTRAINT public despesa_pagamentos despesa_pagamentos_empresa_id_id_key barbearia
+5680; 2606 20143 CONSTRAINT public despesa_pagamentos despesa_pagamentos_pkey barbearia
+5672; 2606 20114 CONSTRAINT public despesas despesas_empresa_id_id_key barbearia
+5674; 2606 20112 CONSTRAINT public despesas despesas_pkey barbearia
+5458; 2606 19254 CONSTRAINT public empresas empresas_pkey barbearia
+5460; 2606 19256 CONSTRAINT public empresas empresas_slug_key barbearia
+5776; 2606 20559 CONSTRAINT public failed_jobs failed_jobs_pkey barbearia
+5778; 2606 20561 CONSTRAINT public failed_jobs failed_jobs_uuid_unique barbearia
+5590; 2606 19768 CONSTRAINT public feriados feriados_empresa_id_data_key barbearia
+5592; 2606 19766 CONSTRAINT public feriados feriados_empresa_id_id_key barbearia
+5594; 2606 19764 CONSTRAINT public feriados feriados_pkey barbearia
+5539; 2606 19565 CONSTRAINT public fornecedores fornecedores_empresa_id_id_key barbearia
+5541; 2606 19563 CONSTRAINT public fornecedores fornecedores_pkey barbearia
+5513; 2606 19462 CONSTRAINT public horarios_profissional horarios_profissional_empresa_id_id_key barbearia
+5515; 2606 19464 CONSTRAINT public horarios_profissional horarios_profissional_empresa_id_profissional_id_dia_semana_key barbearia
+5517; 2606 19460 CONSTRAINT public horarios_profissional horarios_profissional_pkey barbearia
+5774; 2606 20549 CONSTRAINT public job_batches job_batches_pkey barbearia
+5771; 2606 20541 CONSTRAINT public jobs jobs_pkey barbearia
+5737; 2606 20382 CONSTRAINT public liquidacoes_comissao liquidacoes_comissao_empresa_id_comissao_id_key barbearia
+5739; 2606 20380 CONSTRAINT public liquidacoes_comissao liquidacoes_comissao_empresa_id_id_key barbearia
+5741; 2606 20378 CONSTRAINT public liquidacoes_comissao liquidacoes_comissao_pkey barbearia
+5456; 2606 18590 CONSTRAINT public migrations migrations_pkey barbearia
+5760; 2606 20479 CONSTRAINT public modelos_mensagem modelos_mensagem_empresa_id_id_key barbearia
+5762; 2606 20481 CONSTRAINT public modelos_mensagem modelos_mensagem_empresa_id_tipo_key barbearia
+5764; 2606 20477 CONSTRAINT public modelos_mensagem modelos_mensagem_pkey barbearia
+5754; 2606 20444 CONSTRAINT public movimentos_caixa movimentos_caixa_empresa_id_chave_operacao_key barbearia
+5756; 2606 20442 CONSTRAINT public movimentos_caixa movimentos_caixa_empresa_id_id_key barbearia
+5758; 2606 20440 CONSTRAINT public movimentos_caixa movimentos_caixa_pkey barbearia
+5660; 2606 20059 CONSTRAINT public movimentos_cliente movimentos_cliente_empresa_id_chave_operacao_key barbearia
+5662; 2606 20057 CONSTRAINT public movimentos_cliente movimentos_cliente_empresa_id_id_key barbearia
+5664; 2606 20055 CONSTRAINT public movimentos_cliente movimentos_cliente_pkey barbearia
+5686; 2606 20172 CONSTRAINT public movimentos_estoque movimentos_estoque_empresa_id_chave_operacao_key barbearia
+5688; 2606 20170 CONSTRAINT public movimentos_estoque movimentos_estoque_empresa_id_id_key barbearia
+5690; 2606 20168 CONSTRAINT public movimentos_estoque movimentos_estoque_pkey barbearia
+5564; 2606 19665 CONSTRAINT public pacote_servicos pacote_servicos_empresa_id_id_key barbearia
+5566; 2606 19667 CONSTRAINT public pacote_servicos pacote_servicos_empresa_id_pacote_id_servico_id_key barbearia
+5568; 2606 19663 CONSTRAINT public pacote_servicos pacote_servicos_pkey barbearia
+5558; 2606 19650 CONSTRAINT public pacotes pacotes_empresa_id_id_key barbearia
+5560; 2606 19648 CONSTRAINT public pacotes pacotes_pkey barbearia
+5731; 2606 20360 CONSTRAINT public pagamentos_comissao pagamentos_comissao_empresa_id_id_key barbearia
+5733; 2606 20358 CONSTRAINT public pagamentos_comissao pagamentos_comissao_pkey barbearia
+5651; 2606 20032 CONSTRAINT public pagamentos pagamentos_empresa_id_chave_operacao_key barbearia
+5653; 2606 20030 CONSTRAINT public pagamentos pagamentos_empresa_id_id_key barbearia
+5655; 2606 20028 CONSTRAINT public pagamentos pagamentos_pkey barbearia
+5477; 2606 19338 CONSTRAINT public perfis perfis_empresa_id_id_key barbearia
+5479; 2606 19340 CONSTRAINT public perfis perfis_empresa_id_nome_key barbearia
+5481; 2606 19336 CONSTRAINT public perfis perfis_pkey barbearia
+5484; 2606 19357 CONSTRAINT public permissoes_perfil permissoes_perfil_empresa_id_id_key barbearia
+5486; 2606 19359 CONSTRAINT public permissoes_perfil permissoes_perfil_empresa_id_perfil_id_recurso_acao_key barbearia
+5488; 2606 19355 CONSTRAINT public permissoes_perfil permissoes_perfil_pkey barbearia
+5462; 2606 19271 CONSTRAINT public planos planos_nome_key barbearia
+5464; 2606 19269 CONSTRAINT public planos planos_pkey barbearia
+5794; 2606 68163 CONSTRAINT public portal_desafios portal_desafios_pkey barbearia
+5796; 2606 68171 CONSTRAINT public portal_desafios portal_desafios_segredo_hash_unique barbearia
+5584; 2606 19742 CONSTRAINT public preferencias_usuario preferencias_usuario_empresa_id_id_key barbearia
+5586; 2606 19744 CONSTRAINT public preferencias_usuario preferencias_usuario_empresa_id_usuario_id_key barbearia
+5588; 2606 19740 CONSTRAINT public preferencias_usuario preferencias_usuario_pkey barbearia
+5552; 2606 19614 CONSTRAINT public produto_fornecedores produto_fornecedores_empresa_id_id_key barbearia
+5554; 2606 19616 CONSTRAINT public produto_fornecedores produto_fornecedores_empresa_id_produto_id_fornecedor_id_key barbearia
+5556; 2606 19612 CONSTRAINT public produto_fornecedores produto_fornecedores_pkey barbearia
+5544; 2606 19594 CONSTRAINT public produtos produtos_empresa_id_codigo_key barbearia
+5546; 2606 19592 CONSTRAINT public produtos produtos_empresa_id_id_key barbearia
+5548; 2606 19590 CONSTRAINT public produtos produtos_pkey barbearia
+5507; 2606 19435 CONSTRAINT public profissionais profissionais_empresa_id_id_key barbearia
+5509; 2606 19437 CONSTRAINT public profissionais profissionais_empresa_id_usuario_id_key barbearia
+5577; 2606 19716 CONSTRAINT public profissionais_online profissionais_online_empresa_id_id_key barbearia
+5579; 2606 19718 CONSTRAINT public profissionais_online profissionais_online_empresa_id_profissional_id_key barbearia
+5581; 2606 19714 CONSTRAINT public profissionais_online profissionais_online_pkey barbearia
+5511; 2606 19433 CONSTRAINT public profissionais profissionais_pkey barbearia
+5533; 2606 19534 CONSTRAINT public profissional_servicos profissional_servicos_empresa_id_id_key barbearia
+5535; 2606 19536 CONSTRAINT public profissional_servicos profissional_servicos_empresa_id_profissional_id_servico_id_key barbearia
+5537; 2606 19532 CONSTRAINT public profissional_servicos profissional_servicos_pkey barbearia
+5601; 2606 19809 CONSTRAINT public recorrencias recorrencias_empresa_id_id_key barbearia
+5603; 2606 19807 CONSTRAINT public recorrencias recorrencias_pkey barbearia
+5527; 2606 19512 CONSTRAINT public servicos servicos_empresa_id_id_key barbearia
+5529; 2606 19510 CONSTRAINT public servicos servicos_pkey barbearia
+5491; 2606 27439 CONSTRAINT public usuarios usuarios_email_unico barbearia
+5493; 2606 19383 CONSTRAINT public usuarios usuarios_empresa_id_id_key barbearia
+5495; 2606 19385 CONSTRAINT public usuarios usuarios_empresa_id_telefone_key barbearia
+5497; 2606 19381 CONSTRAINT public usuarios usuarios_pkey barbearia
+5726; 2606 20336 CONSTRAINT public vales vales_empresa_id_id_key barbearia
+5728; 2606 20334 CONSTRAINT public vales vales_pkey barbearia
+5779; 1259 20573 INDEX public api_tokens_empresa_id_usuario_id_index barbearia
+5780; 1259 20576 INDEX public api_tokens_expira_em_index barbearia
+5614; 1259 20512 INDEX public ix_agenda_cliente_data barbearia
+5622; 1259 19889 INDEX public ix_agendamento_servicos_agendamento_id barbearia
+5623; 1259 19890 INDEX public ix_agendamento_servicos_servico_id barbearia
+5615; 1259 19857 INDEX public ix_agendamentos_cliente_id barbearia
+5616; 1259 19858 INDEX public ix_agendamentos_profissional_id barbearia
+5617; 1259 19859 INDEX public ix_agendamentos_recorrencia_id barbearia
+5502; 1259 20515 INDEX public ix_aniversarios barbearia
+5469; 1259 20518 INDEX public ix_assinatura_vigente barbearia
+5769; 1259 20509 INDEX public ix_auditoria_usuario_id barbearia
+5599; 1259 19796 INDEX public ix_ausencias_profissional_id barbearia
+5628; 1259 20517 INDEX public ix_caixa_aberto barbearia
+5629; 1259 19915 INDEX public ix_caixas_usuario_abertura_id barbearia
+5706; 1259 20258 INDEX public ix_cliente_pacote_itens_cliente_pacote_id barbearia
+5707; 1259 20259 INDEX public ix_cliente_pacote_itens_servico_id barbearia
+5697; 1259 20228 INDEX public ix_cliente_pacotes_cliente_id barbearia
+5698; 1259 20230 INDEX public ix_cliente_pacotes_comanda_item_id barbearia
+5699; 1259 20229 INDEX public ix_cliente_pacotes_pacote_id barbearia
+5503; 1259 20513 INDEX public ix_clientes_busca barbearia
+5504; 1259 20514 INDEX public ix_clientes_telefone barbearia
+5644; 1259 20005 INDEX public ix_comanda_itens_comanda_id barbearia
+5645; 1259 20008 INDEX public ix_comanda_itens_pacote_id barbearia
+5646; 1259 20007 INDEX public ix_comanda_itens_produto_id barbearia
+5647; 1259 20009 INDEX public ix_comanda_itens_profissional_id barbearia
+5648; 1259 20006 INDEX public ix_comanda_itens_servico_id barbearia
+5636; 1259 19953 INDEX public ix_comandas_agendamento_id barbearia
+5637; 1259 19954 INDEX public ix_comandas_caixa_id barbearia
+5638; 1259 19952 INDEX public ix_comandas_cliente_id barbearia
+5639; 1259 20516 INDEX public ix_comandas_data barbearia
+5722; 1259 20322 INDEX public ix_comissoes_comanda_item_id barbearia
+5723; 1259 20323 INDEX public ix_comissoes_profissional_id barbearia
+5714; 1259 20288 INDEX public ix_consumos_pacote_cliente_pacote_item_id barbearia
+5715; 1259 20289 INDEX public ix_consumos_pacote_comanda_item_id barbearia
+5791; 1259 27475 INDEX public ix_convites_equipe_empresa barbearia
+5748; 1259 20428 INDEX public ix_descontos_vale_pagamento_comissao_id barbearia
+5749; 1259 20429 INDEX public ix_descontos_vale_vale_id barbearia
+5681; 1259 20156 INDEX public ix_despesa_pagamentos_despesa_id barbearia
+5675; 1259 20130 INDEX public ix_despesas_categoria_id barbearia
+5676; 1259 20131 INDEX public ix_despesas_fornecedor_id barbearia
+5518; 1259 19475 INDEX public ix_horarios_profissional_profissional_id barbearia
+5734; 1259 20399 INDEX public ix_liquidacoes_comissao_comissao_id barbearia
+5735; 1259 20398 INDEX public ix_liquidacoes_comissao_pagamento_comissao_id barbearia
+5750; 1259 20465 INDEX public ix_movimentos_caixa_caixa_id barbearia
+5751; 1259 20467 INDEX public ix_movimentos_caixa_despesa_pagamento_id barbearia
+5752; 1259 20466 INDEX public ix_movimentos_caixa_pagamento_id barbearia
+5656; 1259 20080 INDEX public ix_movimentos_cliente_cliente_id barbearia
+5657; 1259 20081 INDEX public ix_movimentos_cliente_comanda_id barbearia
+5658; 1259 20082 INDEX public ix_movimentos_cliente_pagamento_id barbearia
+5682; 1259 20194 INDEX public ix_movimentos_estoque_comanda_item_id barbearia
+5683; 1259 20195 INDEX public ix_movimentos_estoque_fornecedor_id barbearia
+5684; 1259 20193 INDEX public ix_movimentos_estoque_produto_id barbearia
+5561; 1259 19683 INDEX public ix_pacote_servicos_pacote_id barbearia
+5562; 1259 19684 INDEX public ix_pacote_servicos_servico_id barbearia
+5649; 1259 20043 INDEX public ix_pagamentos_comanda_id barbearia
+5729; 1259 20371 INDEX public ix_pagamentos_comissao_profissional_id barbearia
+5482; 1259 19370 INDEX public ix_permissoes_perfil_perfil_id barbearia
+5582; 1259 19755 INDEX public ix_preferencias_usuario_usuario_id barbearia
+5549; 1259 19633 INDEX public ix_produto_fornecedores_fornecedor_id barbearia
+5550; 1259 19632 INDEX public ix_produto_fornecedores_produto_id barbearia
+5542; 1259 19605 INDEX public ix_produtos_categoria_id barbearia
+5575; 1259 19729 INDEX public ix_profissionais_online_profissional_id barbearia
+5505; 1259 19448 INDEX public ix_profissionais_usuario_id barbearia
+5530; 1259 19552 INDEX public ix_profissional_servicos_profissional_id barbearia
+5531; 1259 19553 INDEX public ix_profissional_servicos_servico_id barbearia
+5525; 1259 19523 INDEX public ix_servicos_categoria_id barbearia
+5489; 1259 19396 INDEX public ix_usuarios_perfil_id barbearia
+5724; 1259 20347 INDEX public ix_vales_profissional_id barbearia
+5772; 1259 20542 INDEX public jobs_queue_index barbearia
+5792; 1259 68169 INDEX public portal_desafios_empresa_id_telefone_index barbearia
+5839; 2606 19879 FK CONSTRAINT public agendamento_servicos agendamento_servicos_empresa_id_agendamento_id_fkey barbearia
+5840; 2606 19874 FK CONSTRAINT public agendamento_servicos agendamento_servicos_empresa_id_fkey barbearia
+5841; 2606 19884 FK CONSTRAINT public agendamento_servicos agendamento_servicos_empresa_id_servico_id_fkey barbearia
+5835; 2606 19842 FK CONSTRAINT public agendamentos agendamentos_empresa_id_cliente_id_fkey barbearia
+5836; 2606 19837 FK CONSTRAINT public agendamentos agendamentos_empresa_id_fkey barbearia
+5837; 2606 19847 FK CONSTRAINT public agendamentos agendamentos_empresa_id_profissional_id_fkey barbearia
+5838; 2606 19852 FK CONSTRAINT public agendamentos agendamentos_empresa_id_recorrencia_id_fkey barbearia
+5900; 2606 20568 FK CONSTRAINT public api_tokens api_tokens_empresa_id_usuario_id_foreign barbearia
+5797; 2606 19287 FK CONSTRAINT public assinaturas assinaturas_empresa_id_fkey barbearia
+5798; 2606 19292 FK CONSTRAINT public assinaturas assinaturas_plano_id_fkey barbearia
+5898; 2606 20499 FK CONSTRAINT public auditoria auditoria_empresa_id_fkey barbearia
+5899; 2606 20504 FK CONSTRAINT public auditoria auditoria_empresa_id_usuario_id_fkey barbearia
+5832; 2606 19786 FK CONSTRAINT public ausencias ausencias_empresa_id_fkey barbearia
+5833; 2606 19791 FK CONSTRAINT public ausencias ausencias_empresa_id_profissional_id_fkey barbearia
+5842; 2606 19905 FK CONSTRAINT public caixas caixas_empresa_id_fkey barbearia
+5843; 2606 19910 FK CONSTRAINT public caixas caixas_empresa_id_usuario_abertura_id_fkey barbearia
+5860; 2606 20096 FK CONSTRAINT public categorias_despesa categorias_despesa_empresa_id_fkey barbearia
+5810; 2606 19490 FK CONSTRAINT public categorias categorias_empresa_id_fkey barbearia
+5874; 2606 20248 FK CONSTRAINT public cliente_pacote_itens cliente_pacote_itens_empresa_id_cliente_pacote_id_fkey barbearia
+5875; 2606 20243 FK CONSTRAINT public cliente_pacote_itens cliente_pacote_itens_empresa_id_fkey barbearia
+5876; 2606 20253 FK CONSTRAINT public cliente_pacote_itens cliente_pacote_itens_empresa_id_servico_id_fkey barbearia
+5870; 2606 20213 FK CONSTRAINT public cliente_pacotes cliente_pacotes_empresa_id_cliente_id_fkey barbearia
+5871; 2606 20223 FK CONSTRAINT public cliente_pacotes cliente_pacotes_empresa_id_comanda_item_id_fkey barbearia
+5872; 2606 20208 FK CONSTRAINT public cliente_pacotes cliente_pacotes_empresa_id_fkey barbearia
+5873; 2606 20218 FK CONSTRAINT public cliente_pacotes cliente_pacotes_empresa_id_pacote_id_fkey barbearia
+5805; 2606 19412 FK CONSTRAINT public clientes clientes_empresa_id_fkey barbearia
+5848; 2606 19980 FK CONSTRAINT public comanda_itens comanda_itens_empresa_id_comanda_id_fkey barbearia
+5849; 2606 19975 FK CONSTRAINT public comanda_itens comanda_itens_empresa_id_fkey barbearia
+5850; 2606 19995 FK CONSTRAINT public comanda_itens comanda_itens_empresa_id_pacote_id_fkey barbearia
+5851; 2606 19990 FK CONSTRAINT public comanda_itens comanda_itens_empresa_id_produto_id_fkey barbearia
+5852; 2606 20000 FK CONSTRAINT public comanda_itens comanda_itens_empresa_id_profissional_id_fkey barbearia
+5853; 2606 19985 FK CONSTRAINT public comanda_itens comanda_itens_empresa_id_servico_id_fkey barbearia
+5844; 2606 19942 FK CONSTRAINT public comandas comandas_empresa_id_agendamento_id_fkey barbearia
+5845; 2606 19947 FK CONSTRAINT public comandas comandas_empresa_id_caixa_id_fkey barbearia
+5846; 2606 19937 FK CONSTRAINT public comandas comandas_empresa_id_cliente_id_fkey barbearia
+5847; 2606 19932 FK CONSTRAINT public comandas comandas_empresa_id_fkey barbearia
+5880; 2606 20312 FK CONSTRAINT public comissoes comissoes_empresa_id_comanda_item_id_fkey barbearia
+5881; 2606 20307 FK CONSTRAINT public comissoes comissoes_empresa_id_fkey barbearia
+5882; 2606 20317 FK CONSTRAINT public comissoes comissoes_empresa_id_profissional_id_fkey barbearia
+5826; 2606 19702 FK CONSTRAINT public config_agendamento config_agendamento_empresa_id_fkey barbearia
+5799; 2606 19323 FK CONSTRAINT public configuracoes configuracoes_empresa_id_fkey barbearia
+5877; 2606 20278 FK CONSTRAINT public consumos_pacote consumos_pacote_empresa_id_cliente_pacote_item_id_fkey barbearia
+5878; 2606 20283 FK CONSTRAINT public consumos_pacote consumos_pacote_empresa_id_comanda_item_id_fkey barbearia
+5879; 2606 20273 FK CONSTRAINT public consumos_pacote consumos_pacote_empresa_id_fkey barbearia
+5901; 2606 27465 FK CONSTRAINT public convites_equipe convites_equipe_empresa_id_fkey barbearia
+5902; 2606 27470 FK CONSTRAINT public convites_equipe convites_equipe_empresa_id_profissional_id_fkey barbearia
+5890; 2606 20413 FK CONSTRAINT public descontos_vale descontos_vale_empresa_id_fkey barbearia
+5891; 2606 20418 FK CONSTRAINT public descontos_vale descontos_vale_empresa_id_pagamento_comissao_id_fkey barbearia
+5892; 2606 20423 FK CONSTRAINT public descontos_vale descontos_vale_empresa_id_vale_id_fkey barbearia
+5864; 2606 20151 FK CONSTRAINT public despesa_pagamentos despesa_pagamentos_empresa_id_despesa_id_fkey barbearia
+5865; 2606 20146 FK CONSTRAINT public despesa_pagamentos despesa_pagamentos_empresa_id_fkey barbearia
+5861; 2606 20120 FK CONSTRAINT public despesas despesas_empresa_id_categoria_id_fkey barbearia
+5862; 2606 20115 FK CONSTRAINT public despesas despesas_empresa_id_fkey barbearia
+5863; 2606 20125 FK CONSTRAINT public despesas despesas_empresa_id_fornecedor_id_fkey barbearia
+5831; 2606 19769 FK CONSTRAINT public feriados feriados_empresa_id_fkey barbearia
+5816; 2606 19566 FK CONSTRAINT public fornecedores fornecedores_empresa_id_fkey barbearia
+5808; 2606 19465 FK CONSTRAINT public horarios_profissional horarios_profissional_empresa_id_fkey barbearia
+5809; 2606 19470 FK CONSTRAINT public horarios_profissional horarios_profissional_empresa_id_profissional_id_fkey barbearia
+5887; 2606 20393 FK CONSTRAINT public liquidacoes_comissao liquidacoes_comissao_empresa_id_comissao_id_fkey barbearia
+5888; 2606 20383 FK CONSTRAINT public liquidacoes_comissao liquidacoes_comissao_empresa_id_fkey barbearia
+5889; 2606 20388 FK CONSTRAINT public liquidacoes_comissao liquidacoes_comissao_empresa_id_pagamento_comissao_id_fkey barbearia
+5897; 2606 20482 FK CONSTRAINT public modelos_mensagem modelos_mensagem_empresa_id_fkey barbearia
+5893; 2606 20450 FK CONSTRAINT public movimentos_caixa movimentos_caixa_empresa_id_caixa_id_fkey barbearia
+5894; 2606 20460 FK CONSTRAINT public movimentos_caixa movimentos_caixa_empresa_id_despesa_pagamento_id_fkey barbearia
+5895; 2606 20445 FK CONSTRAINT public movimentos_caixa movimentos_caixa_empresa_id_fkey barbearia
+5896; 2606 20455 FK CONSTRAINT public movimentos_caixa movimentos_caixa_empresa_id_pagamento_id_fkey barbearia
+5856; 2606 20065 FK CONSTRAINT public movimentos_cliente movimentos_cliente_empresa_id_cliente_id_fkey barbearia
+5857; 2606 20070 FK CONSTRAINT public movimentos_cliente movimentos_cliente_empresa_id_comanda_id_fkey barbearia
+5858; 2606 20060 FK CONSTRAINT public movimentos_cliente movimentos_cliente_empresa_id_fkey barbearia
+5859; 2606 20075 FK CONSTRAINT public movimentos_cliente movimentos_cliente_empresa_id_pagamento_id_fkey barbearia
+5866; 2606 20183 FK CONSTRAINT public movimentos_estoque movimentos_estoque_empresa_id_comanda_item_id_fkey barbearia
+5867; 2606 20173 FK CONSTRAINT public movimentos_estoque movimentos_estoque_empresa_id_fkey barbearia
+5868; 2606 20188 FK CONSTRAINT public movimentos_estoque movimentos_estoque_empresa_id_fornecedor_id_fkey barbearia
+5869; 2606 20178 FK CONSTRAINT public movimentos_estoque movimentos_estoque_empresa_id_produto_id_fkey barbearia
+5823; 2606 19668 FK CONSTRAINT public pacote_servicos pacote_servicos_empresa_id_fkey barbearia
+5824; 2606 19673 FK CONSTRAINT public pacote_servicos pacote_servicos_empresa_id_pacote_id_fkey barbearia
+5825; 2606 19678 FK CONSTRAINT public pacote_servicos pacote_servicos_empresa_id_servico_id_fkey barbearia
+5822; 2606 19651 FK CONSTRAINT public pacotes pacotes_empresa_id_fkey barbearia
+5885; 2606 20361 FK CONSTRAINT public pagamentos_comissao pagamentos_comissao_empresa_id_fkey barbearia
+5886; 2606 20366 FK CONSTRAINT public pagamentos_comissao pagamentos_comissao_empresa_id_profissional_id_fkey barbearia
+5854; 2606 20038 FK CONSTRAINT public pagamentos pagamentos_empresa_id_comanda_id_fkey barbearia
+5855; 2606 20033 FK CONSTRAINT public pagamentos pagamentos_empresa_id_fkey barbearia
+5800; 2606 19341 FK CONSTRAINT public perfis perfis_empresa_id_fkey barbearia
+5801; 2606 19360 FK CONSTRAINT public permissoes_perfil permissoes_perfil_empresa_id_fkey barbearia
+5802; 2606 19365 FK CONSTRAINT public permissoes_perfil permissoes_perfil_empresa_id_perfil_id_fkey barbearia
+5903; 2606 68164 FK CONSTRAINT public portal_desafios portal_desafios_empresa_id_foreign barbearia
+5829; 2606 19745 FK CONSTRAINT public preferencias_usuario preferencias_usuario_empresa_id_fkey barbearia
+5830; 2606 19750 FK CONSTRAINT public preferencias_usuario preferencias_usuario_empresa_id_usuario_id_fkey barbearia
+5819; 2606 19617 FK CONSTRAINT public produto_fornecedores produto_fornecedores_empresa_id_fkey barbearia
+5820; 2606 19627 FK CONSTRAINT public produto_fornecedores produto_fornecedores_empresa_id_fornecedor_id_fkey barbearia
+5821; 2606 19622 FK CONSTRAINT public produto_fornecedores produto_fornecedores_empresa_id_produto_id_fkey barbearia
+5817; 2606 19600 FK CONSTRAINT public produtos produtos_empresa_id_categoria_id_fkey barbearia
+5818; 2606 19595 FK CONSTRAINT public produtos produtos_empresa_id_fkey barbearia
+5806; 2606 19438 FK CONSTRAINT public profissionais profissionais_empresa_id_fkey barbearia
+5807; 2606 19443 FK CONSTRAINT public profissionais profissionais_empresa_id_usuario_id_fkey barbearia
+5827; 2606 19719 FK CONSTRAINT public profissionais_online profissionais_online_empresa_id_fkey barbearia
+5828; 2606 19724 FK CONSTRAINT public profissionais_online profissionais_online_empresa_id_profissional_id_fkey barbearia
+5813; 2606 19537 FK CONSTRAINT public profissional_servicos profissional_servicos_empresa_id_fkey barbearia
+5814; 2606 19542 FK CONSTRAINT public profissional_servicos profissional_servicos_empresa_id_profissional_id_fkey barbearia
+5815; 2606 19547 FK CONSTRAINT public profissional_servicos profissional_servicos_empresa_id_servico_id_fkey barbearia
+5834; 2606 19810 FK CONSTRAINT public recorrencias recorrencias_empresa_id_fkey barbearia
+5811; 2606 19518 FK CONSTRAINT public servicos servicos_empresa_id_categoria_id_fkey barbearia
+5812; 2606 19513 FK CONSTRAINT public servicos servicos_empresa_id_fkey barbearia
+5803; 2606 19386 FK CONSTRAINT public usuarios usuarios_empresa_id_fkey barbearia
+5804; 2606 19391 FK CONSTRAINT public usuarios usuarios_empresa_id_perfil_id_fkey barbearia
+5883; 2606 20337 FK CONSTRAINT public vales vales_empresa_id_fkey barbearia
+5884; 2606 20342 FK CONSTRAINT public vales vales_empresa_id_profissional_id_fkey barbearia
